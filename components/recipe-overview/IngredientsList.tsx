@@ -1,8 +1,8 @@
 import React from "react";
-import { RecipeIngredient } from "@/lib/validations/recipe";
+import { Recipe } from "@/lib/validations/recipe";
 
 interface IngredientsListProps {
-  ingredients: RecipeIngredient[];
+  ingredients: Recipe["ingredients"];
   baseServings: number;
   targetServings: number;
 }
