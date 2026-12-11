@@ -18,9 +18,7 @@ export function IngredientPicker({
   categories = INGREDIENT_CATEGORIES,
 }: IngredientPickerProps) {
   const [searchQuery, setSearchQuery] = useState("");
-  const [openCategoryId, setOpenCategoryId] = useState<string | null>(
-    categories[0]?.id ?? null
-  );
+  const [openCategoryId, setOpenCategoryId] = useState<string | null>(null);
 
   const trimmedQuery = searchQuery.trim();
 
